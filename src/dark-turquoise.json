@@ -59,6 +59,7 @@
 		"sideBarSectionHeader.foreground": "~lightMain~",
 		"progressBar.background": "~string~",
 		"terminal.background": "~black~",
+		"panel.background": "~black~",
 		"debugToolBar.background": "~black~",
 		"editorPane.background": "~main~",
 		"notifications.background": "~darkGrey~"
