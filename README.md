@@ -1,8 +1,8 @@
 # Dark Turquoise
 
-[![Version](https://img.shields.io/visual-studio-marketplace/v/vhood.dark-turquoise?style=for-the-badge&colorA=10262e&colorB=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/vhood.dark-turquoise?style=for-the-badge&colorA=10262e&colorB=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise)
-[![Rating](https://img.shields.io/visual-studio-marketplace/stars/vhood.dark-turquoise?style=for-the-badge&colorA=10262e&colorB=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise&ssr=false#review-details)
+[![Version](https://vsmarketplacebadges.dev/version-short/vhood.dark-turquoise.svg?style=for-the-badge&labelColor=10262e&color=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/vhood.dark-turquoise.svg?style=for-the-badge&labelColor=10262e&color=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise)
+[![Rating](https://vsmarketplacebadges.dev/rating-star/vhood.dark-turquoise.svg?style=for-the-badge&labelColor=10262e&color=116062)](https://marketplace.visualstudio.com/items?itemName=vhood.dark-turquoise&ssr=false#review-details)
 
 ***
 
