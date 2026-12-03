@@ -1,5 +1,19 @@
 # Release Notes
 
+## [[2.3.0](https://github.com/vhood/vscode-dark-turquoise/releases/tag/v2.3.0)] - 2026-12-03
+
+>**Add**
+
+- panel background color
+
+>**Change**
+
+- screenshots
+
+>**Fix**
+
+- README.md badges
+
 ## [[2.2.1](https://github.com/vhood/vscode-dark-turquoise/releases/tag/v2.2.1)] - 2024-10-08
 
 >**Add**
